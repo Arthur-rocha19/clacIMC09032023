@@ -15,4 +15,8 @@ body{
 /*CABECALHO*/
 head{
     background:linear-gradient(135deg, #0077cc, #005fa3);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0);
 }
